@@ -1,0 +1,4 @@
+project_name = "LOCAL INFRASTRUCTURE MANAGER"
+project_owner = "Aisha"
+environment = "dev"
+create_file = false
