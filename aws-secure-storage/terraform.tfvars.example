@@ -1,0 +1,3 @@
+bucket_name = "your-unique-bucket-name"
+project_name =  "AWS Secure Storage"
+environment = "dev"
