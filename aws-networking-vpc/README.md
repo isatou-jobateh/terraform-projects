@@ -29,7 +29,7 @@ I read the Terraform Registry pages for `aws_vpc`, `aws_subnet`, `aws_internet_g
 
 ### Architecture
 
-![aws-networking-vp](screenshots\aws-networking-vpc-diagram.png)
+![AWS networking architecture](screenshots/aws-networking-vpc-diagram.png)
 
 | Resource | Count | Purpose |
 |----------|-------|---------|
