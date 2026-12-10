@@ -96,7 +96,7 @@ The plan showed **12 to add, 0 to change, 0 to destroy**, with the right CIDRs, 
 ![aws-networking-vpc](screenshots/plan-05.png)
 ![aws-networking-vpc](screenshots/plan-06.png)
 ![aws-networking-vpc](screenshots/plan-07.png)
-![aws-networking-vpc](screenshots/plan-08png)
+![aws-networking-vpc](screenshots/plan-08.png)
 
 
 Things that went wrong along the way:
