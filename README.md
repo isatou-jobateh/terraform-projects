@@ -29,7 +29,20 @@ Each project is organized in its own directory and includes Terraform configurat
 | 02 | AWS Storage Infrastructure | Automate AWS storage resources using Terraform. |
 | 03 | AWS Networking / VPC | Configure AWS networking infrastructure using Terraform. |
 | 04 | AWS EC2 Infrastructure | Provision and manage EC2 infrastructure using Terraform. | 
-| 05 | Larger AWS Infrastructure Project | Combine Terraform concepts to build a more comprehensive infrastructure configuration. |
+| 05 | AWS Monitoring Alerting | Terraform configuration that watches the CPU usage of an EC2 instance |
+
+# Terraform Projects
+
+Five Terraform projects, from local files up to AWS networking, servers and monitoring. I validated and planned each one.
+
+| # | Project | What it covers |
+|---|---------|----------------|
+| 1 | [Local Infrastructure Manager](local-infrastructure-manager) | Variables, locals, functions, modules, outputs |
+| 2 | [AWS Secure Storage](aws-secure-storage) | S3 bucket with versioning, encryption and no public access |
+| 3 | [AWS Networking](aws-networking-vpc) | VPC, public and private subnets, routing |
+| 4 | [AWS EC2 Infrastructure](aws-ec2-infrastructure) | Server, security group, encrypted disk |
+| 5 | [AWS Monitoring and Alerting](aws-monitoring-alerting) | CloudWatch dashboard and alarm, SNS email alerts |
+
 
 ## Repository Structure
 
@@ -50,7 +63,7 @@ terraform-projects/
 ├── 04-aws-ec2/
 │   └── README.md
 │
-└── 05-aws-infrastructure-project/
+└── 05-aws-monitoring-alerting/
     └── README.md
 ```
 
