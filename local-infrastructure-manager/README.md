@@ -2,17 +2,16 @@
 
 A small Terraform project that creates and manages project files on my own computer. It was my first project, built to learn how Terraform works before touching the cloud.
 
-## 1. The problem I wanted to solve
+## 1. What I wanted to build
 
-Every project needs the same basic files, like an info file and a welcome message. Writing them by hand each time is boring, and when something changes (the owner, the environment) I have to remember to update every file.
 
-I wanted to describe what I need once, in code, and let Terraform create and update the files for me.
+I wanted to learn how Terraform works before moving on to cloud projects. I decided to start with something simple by using Terraform to create and manage a few files on my computer.
 
-## 2. Who has this problem and why it matters
+I wanted to practise using variables, resources and outputs, and understand how Terraform takes the settings I provide and uses them to create files.
 
-Anyone who sets up the same thing over and over: developers starting projects, and teams running dev, staging and prod environments. Doing it by hand leads to typos and files that don't match each other.
+## 2. Why I wanted to learn this
 
-The same problem is much bigger in cloud work, where the "files" are servers and databases. I'm working towards a cloud engineering role, so I wanted to learn the workflow on something small and safe.
+I wanted to understand how Terraform works in practice instead of only learning the commands and concepts. Starting with files on my own computer gave me a simple way to practise how Terraform creates, manages and updates resources before moving on to AWS.
 
 ## 3. What I researched and the alternatives I considered
 

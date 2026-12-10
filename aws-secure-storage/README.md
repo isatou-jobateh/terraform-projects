@@ -2,17 +2,15 @@
 
 A Terraform configuration for a private, encrypted, versioned Amazon S3 bucket. 
 
-## 1. The problem I wanted to solve
+## 1. What I wanted to build 
 
-Imagine a company needs a place to keep project documents and backups. The storage has to be private, encrypted, and protected against files being overwritten or deleted by mistake. Setting that up by clicking through the AWS console is easy to get wrong, and one missed setting can leave a bucket public.
+After learning the basics of Terraform, I wanted to start working with AWS resources. I decided to build a storage project using Amazon S3 and learn how to manage it with Terraform.
 
-I wanted every setting written in code, so the same secure bucket is created the same way every time.
+I wanted to practise creating an S3 bucket, setting up security options, controlling access and understanding how to protect files stored in the cloud.
 
-## 2. Who has this problem and why it matters
+## 2. Why I wanted to learn this
 
-Any team storing files in the cloud. Misconfigured S3 buckets are one of the most common causes of data leaks, usually because a bucket was left public or unencrypted. And without version history, an overwritten file is gone for good.
-
-I'm aiming for a cloud engineering role, so I wanted to practise building storage the secure way from the start.
+I wanted to get more comfortable working with AWS resources and understand how storage works in the cloud. I also wanted to learn about the security settings available in S3 and how Terraform can be used to manage them.
 
 ## 3. What I researched and the alternatives I considered
 
