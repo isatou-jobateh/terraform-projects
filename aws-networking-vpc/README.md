@@ -29,7 +29,7 @@ I read the Terraform Registry pages for `aws_vpc`, `aws_subnet`, `aws_internet_g
 
 ### Architecture
 
-![aws-networking-vpc](screenshots/aws-netwoking-vpc-diagram.png)
+![aws-networking-vp](screenshots\aws-networking-vpc-diagram.png)
 
 | Resource | Count | Purpose |
 |----------|-------|---------|
@@ -96,7 +96,7 @@ The plan showed **12 to add, 0 to change, 0 to destroy**, with the right CIDRs, 
 ![aws-networking-vpc](screenshots/plan-05.png)
 ![aws-networking-vpc](screenshots/plan-06.png)
 ![aws-networking-vpc](screenshots/plan-07.png)
-![aws-networking-vpc](screenshots/plan-0.8png)
+![aws-networking-vpc](screenshots/plan-08png)
 
 
 Things that went wrong along the way:
